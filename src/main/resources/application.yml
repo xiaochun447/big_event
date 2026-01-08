@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: big_event
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/big_event
+    username: root
+    password: 447164643
+
+#    mybatis
+mybatis:
+#  开启驼峰命名
+  configuration:
+    map-underscore-to-camel-case: true
+#包扫描起别名
+  type-aliases-package: com.bdqn.pojo
+#  映射
+  mapper-locations: classpath:/mybatis/*Mapper.xml
+
+#日志
+logging:
+  level:
+    root: info
+    com.bdqn.mapper: debug
+
